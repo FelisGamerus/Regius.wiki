@@ -1,9 +1,9 @@
 ## Spawning:
-Ball pythons spawn in savannas in groups of 1. There is a chance (1/10 by default) for a naturally-spawned python to exhibit a special morph. <br><br>
+**Ball pythons** spawn in **savannas** in groups of 1. There is a chance (1/10 by default) for a naturally-spawned python to exhibit a special **morph**. <br><br>
 ![A naturally-spawned pastel ball python](https://github.com/FelisGamerus/Regius/blob/main/.github/wiki/wild-pastel.png)
 
 ## Behavior:
 ### Breeding:
-Ball pythons can be bred by feeding two pythons raw rabbit meat, after which a single baby python will be produced.
+Ball pythons can be bred by feeding two pythons **raw rabbit meat**, after which a single baby python will be produced.
 ### Hunting:
-Ball pythons will naturally chase and kill rabbits and chickens. <br><br>
+Ball pythons will naturally chase and kill **rabbits** and **chickens**. <br><br>
