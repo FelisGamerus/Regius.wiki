@@ -1,7 +1,7 @@
-[Home](https://github.com/FelisGamerus/Regius/wiki)
+### [Home](https://github.com/FelisGamerus/Regius/wiki)
 ***
-**Ball Pythons**
+### Ball Pythons
 ***
-**Blocks**
+### Blocks
 * [Sphagnum Moss](https://github.com/FelisGamerus/Regius/wiki/Sphagnum-Moss)
 * [Hollow Logs](https://github.com/FelisGamerus/Regius/wiki/Hollow-Logs)
