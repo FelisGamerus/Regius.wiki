@@ -5,5 +5,7 @@
 ## Behavior:
 ### Breeding:
 Ball pythons can be bred by feeding two pythons **raw rabbit meat**, after which a single baby python will be produced.
+### Genetics:
+See "[Morphs](https://github.com/FelisGamerus/Regius/wiki/Morphs)"
 ### Hunting:
 Ball pythons will naturally chase and kill **rabbits** and **chickens**. <br><br>
