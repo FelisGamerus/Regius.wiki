@@ -2,6 +2,7 @@
 ***
 ### Ball Pythons
 * [Ball Pythons](https://github.com/FelisGamerus/Regius/wiki/Ball-Pythons)
+* [Genetics](https://github.com/FelisGamerus/Regius/wiki/Genetics)
 ***
 ### Blocks
 * [Sphagnum Moss](https://github.com/FelisGamerus/Regius/wiki/Sphagnum-Moss)
