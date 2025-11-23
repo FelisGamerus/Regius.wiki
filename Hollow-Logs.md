@@ -1,5 +1,5 @@
 ## Crafting:
-Hollow logs can be crafted with 8 vanilla logs in the same pattern as a chest: <br>
+**Hollow logs** can be crafted with 8 vanilla logs in the same pattern as a chest: <br>
 `[][][]` <br>
 `[]  []` <br>
 `[][][]` <br><br>
