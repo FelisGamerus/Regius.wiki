@@ -1,4 +1,4 @@
-## Obtaining:
+## Growth:
 **Sphagnum moss** is a plant that can be found naturally growing in swamps. <br><br>
 Sphagnum moss plants can also be bone mealed to create more sphagnum moss items, similar to tall flowers.
 <br><br>
