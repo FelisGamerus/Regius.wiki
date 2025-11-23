@@ -1,0 +1,1 @@
+Sphagnum moss is a plant that can be found naturally growing in swamps.
