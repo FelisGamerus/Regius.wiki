@@ -15,7 +15,7 @@ During the breeding process, one gene for each locus (Where the genes are locate
 ![A Punnett square for the potential offspring of two heterozygous pastel ball pythons](https://github.com/FelisGamerus/Regius/blob/main/src/main/resources/assets/regius/textures/patchouli_images/punnett_square_incomplete_dominant.png)
 
 ## Summoning:
-To summon a ball python with a specific morph combinations, enter the following command: <br>
+To summon a ball python with a specific morph combination, enter the following command: <br>
 `/summon regius:ball_python ~ ~ ~ {Genotype:*Genotype goes here*}` <br>
 For example, to summon an albino ball python, you would enter <br>
 `/summon regius:ball_python ~ ~ ~ {Genotype:albino}` <br>
