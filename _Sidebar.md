@@ -11,3 +11,6 @@
 ### Items
 * [Ball Pythons and You](https://github.com/FelisGamerus/Regius/wiki/Ball-Pythons-and-You)
 * [Bucket of Ball Python](https://github.com/FelisGamerus/Regius/wiki/Bucket-of-Ball-Python)
+***
+### Documentation
+* [Tags](https://github.com/FelisGamerus/Regius/wiki/Tags)
