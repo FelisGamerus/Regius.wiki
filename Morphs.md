@@ -20,5 +20,7 @@ See [Summoning Ball Pythons](https://github.com/FelisGamerus/Regius/wiki/Summoni
 ## Invalid:
 By breeding enough morphs on to a ball python, you can create a combination of morphs that the mod author could not find a texture reference for.
 
-For your achievement, you are rewarded with a unique "invalid" ball python. Invalid ball pythons have a unique black-and-magenta pattern which is also reflected in the texture for their bucket of ball python forms. <br><br>
+For your achievement, you are rewarded with a unique "invalid" ball python. Invalid ball pythons have a unique black-and-magenta pattern which is also reflected in the texture for their bucket of ball python forms.
+
+**This is not a bug, this is intended behavior.** <br><br>
 ![A black and magenta ball python](https://github.com/FelisGamerus/Regius/blob/main/.github/wiki/invalid.png)
