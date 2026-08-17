@@ -13,4 +13,5 @@
 * [Bucket of Ball Python](https://github.com/FelisGamerus/Regius/wiki/Bucket-of-Ball-Python)
 ***
 ### Documentation
+* [Summoning Ball Pythons](https://github.com/FelisGamerus/Regius/wiki/Summoning-Ball-Pythons)
 * [Tags](https://github.com/FelisGamerus/Regius/wiki/Tags)
