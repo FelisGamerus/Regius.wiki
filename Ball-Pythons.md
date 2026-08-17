@@ -12,6 +12,6 @@ Ball pythons will naturally chase and kill **rabbits** and **chickens**.
 ### Eating:
 Ball pythons can pick up **raw rabbit** and **raw chicken**. They will stay still, slowly pulling the food in. After 20 seconds, they will eat the food.
 <br><br>
-![A ball python eating raw chicken](https://github.com/FelisGamerus/Regius/blob/main/.github/wiki/ball-python-eating.png)
+![A ball python eating raw chicken](https://github.com/FelisGamerus/Regius/blob/main/.github/wiki/eating.png)
 
 <br><br>
