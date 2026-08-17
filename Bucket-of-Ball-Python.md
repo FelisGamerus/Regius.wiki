@@ -6,9 +6,10 @@ If the ball python is holding an item, it will spit it out before being bucketed
 Using the bucket on the ground will release the ball python. <br><br>
 
 ## Identifying Morphs:
-If a ball python is albino or invalid, it will have a unique bucket icon. <br><br>
+If a ball python is albino or invalid, it will have a unique bucket icon.
 
-When hovering over a bucket of ball python in the inventory, the visible morphs (If any) that the ball python has will be displayed below the item name similar to tropical fish. <br><br>
+When hovering over a bucket of ball python in the inventory, the visible morphs (If any) that the ball python has will be displayed below the item name similar to tropical fish.
+
 Importantly, if a snake is heterozygous for a recessive morph, that morph's name will not be displayed.
 <br><br>
 ![A screenshot of a Minecraft inventory with "Pinstripe" displayed below the name of a bucket of ball python](https://github.com/FelisGamerus/Regius/blob/main/.github/wiki/bucket-morph.png)
