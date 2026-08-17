@@ -1,4 +1,4 @@
-## Basic info:
+## Basic Info:
 * **Health points:** 10 (5 hearts)
 * **Behavior:** passive
 * **Attack strength:** 4 (2 hearts) against rabbits or chickens only
