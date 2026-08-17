@@ -14,5 +14,5 @@ During the breeding process, one gene for each locus (Where the genes are locate
 <br><br>
 ![A Punnett square for the potential offspring of two heterozygous pastel ball pythons](https://github.com/FelisGamerus/Regius/blob/main/src/main/resources/assets/regius/textures/patchouli_images/punnett_square_incomplete_dominant.png)
 
-##Summoning:
+## Summoning:
 See [Summoning Ball Pythons](https://github.com/FelisGamerus/Regius/wiki/Summoning-Ball-Pythons)
