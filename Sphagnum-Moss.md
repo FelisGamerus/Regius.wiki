@@ -1,5 +1,5 @@
 ## Growth:
-**Sphagnum moss** is a plant that can be found naturally growing in swamps.
+**Sphagnum moss** is a plant that can be found naturally growing in swamps. To create more, use bone meal on it like you would for a rose, peony, lilac, or sunflower.
 <br><br>
 ![Wild sphagnum moss in a swamp](https://github.com/FelisGamerus/Regius/blob/main/.github/wiki/wild-sphagnum.png)
 
