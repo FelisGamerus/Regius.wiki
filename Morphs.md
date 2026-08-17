@@ -13,3 +13,6 @@ A **morph** has one of three **dominance types**:
 During the breeding process, one gene for each locus (Where the genes are located and what morph(s) they control) is taken from each parent and combined to form the genetics for the baby python. The possible results of pairings for one or more specific loci are often represented through a Punnett square.
 <br><br>
 ![A Punnett square for the potential offspring of two heterozygous pastel ball pythons](https://github.com/FelisGamerus/Regius/blob/main/src/main/resources/assets/regius/textures/patchouli_images/punnett_square_incomplete_dominant.png)
+
+##Summoning:
+See [Summoning Ball Pythons](https://github.com/FelisGamerus/Regius/wiki/Summoning-Ball-Pythons)
