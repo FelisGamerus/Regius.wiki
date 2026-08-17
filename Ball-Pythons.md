@@ -1,3 +1,9 @@
+## Basic info:
+* Health points: 10 (5 hearts)
+* Behavior: passive
+* Attack strength: 4 (2 hearts) against rabbits or chickens only
+* Speed: 0.165
+
 ## Spawning:
 **Ball pythons** spawn in **savannas** in groups of 1. There is a chance (1/10 by default) for a naturally-spawned python to exhibit a special **morph**. <br><br>
 ![A naturally-spawned pastel ball python](https://github.com/FelisGamerus/Regius/blob/main/.github/wiki/wild-pastel.png)
