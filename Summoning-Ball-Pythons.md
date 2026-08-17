@@ -1,7 +1,7 @@
 To summon a ball python with a specific morph combination, enter the following command: <br>
 `/summon regius:ball_python ~ ~ ~ {Genotype:*Genotype goes here*}`
 
-For example, to summon an albino ball python, you would enter <br>
+For example, to summon an albino ball python, you would enter
 `/summon regius:ball_python ~ ~ ~ {Genotype:albino}` <br>
 or, for a lemon blast (Pastel + pinstripe), enter <br>
 `/summon regius:ball_python ~ ~ ~ {Genotype:pastel_pinstripe}` <br><br>
