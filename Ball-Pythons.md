@@ -9,3 +9,7 @@ Ball pythons can be bred by feeding two pythons **raw rabbit meat**, after which
 See "[Morphs](https://github.com/FelisGamerus/Regius/wiki/Morphs)"
 ### Hunting:
 Ball pythons will naturally chase and kill **rabbits** and **chickens**. <br><br>
+### Eating:
+Ball pythons can pick up **raw rabbit** and **raw chicken**. They will stay still, slowly pulling the food in. After 20 seconds, they will eat the food.
+<br><br>
+![A ball python eating raw chicken](https://github.com/FelisGamerus/Regius/blob/main/.github/wiki/ball-python-eating.png)
